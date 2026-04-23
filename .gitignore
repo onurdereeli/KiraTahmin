@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# Raw and processed data
+data/raw/*
+data/processed/*
+
+# Keep folder structure
+!data/raw/
+!data/raw/.gitkeep
+!data/processed/
+!data/processed/.gitkeep
